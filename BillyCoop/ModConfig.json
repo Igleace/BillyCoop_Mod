@@ -1,0 +1,21 @@
+{
+  "ModId": "billyhatcher.mod.coop4p",
+  "ModName": "BillyCoop",
+  "ModAuthor": "Mael Auffray",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Co-op mod for Billy Hatcher PC that adds up to 4-player split-screen adventure with per-player cameras, viewports, and HUD based on active controllers.",
+  "ModDll": "BillyCoop.dll",
+  "ModIcon": "Preview.png",
+  "ModR2RManagedDll32": "x86/BillyCoop.dll",
+  "ModR2RManagedDll64": "x64/BillyCoop.dll",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "BillyCoop.ReleaseMetadata.json",
+  "PluginData": {},
+  "IsUniversalMod": false,
+  "ModDependencies": [ "reloaded.sharedlib.hooks" ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [],
+  "ProjectUrl": ""
+}
