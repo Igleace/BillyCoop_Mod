@@ -114,7 +114,7 @@ namespace BillyCoop.Hooks.View
             w.TestEaxEax();
             int jeSkip2 = w.JeNearPlaceholder();
 
-            w.MovBytePtrEaxDispImm8(0x24, 0x01);
+            w.MovBytePtrEaxDispImm8(0x24, (byte)playerIndex);
 
             w.PushImm32(playerIndex);
             int callGetPlayer2 = w.CallRel32Placeholder();
